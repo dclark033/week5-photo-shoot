@@ -1,0 +1,28 @@
+body {
+  background-image: url("assets/images/background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  user-select: none;
+}
+
+.animal {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+}
+
+.img-animal {
+  width: 100%;
+}
+
+.img-animal:hover {
+  cursor: crosshair;
+}
+
+.container {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
